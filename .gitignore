@@ -1,0 +1,7 @@
+*.class
+.env
+.env.*
+!.env.example
+target/
+.vscode/
+mysql-connector-j-26.10.0/
